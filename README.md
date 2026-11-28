@@ -62,9 +62,9 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/shivansh-sharma-a72283283"><img src="https://img.shields.io/badge/LINKEDIN-shivansh--sharma-FFD400?style=for-the-badge&logo=linkedin&logoColor=0a0a0a&labelColor=FFD400&color=0a0a0a" alt="LinkedIn" /></a>
-<a href="https://huggingface.co/shivansh012"><img src="https://img.shields.io/badge/HUGGINGFACE-shivansh012-FFD400?style=for-the-badge&logo=huggingface&logoColor=0a0a0a&labelColor=FFD400&color=0a0a0a" alt="HuggingFace" /></a>
-<a href="https://alfred-khaki.vercel.app"><img src="https://img.shields.io/badge/ALFRED-live-FFD400?style=for-the-badge&logo=vercel&logoColor=0a0a0a&labelColor=FFD400&color=0a0a0a" alt="Alfred" /></a>
+<a href="https://www.linkedin.com/in/shivansh-sharma-a72283283"><img src="https://img.shields.io/badge/LINKEDIN-shivansh--sharma-0a0606?style=for-the-badge&logo=linkedin&logoColor=EDE6E2&labelColor=D2231B&color=0a0606" alt="LinkedIn" /></a>
+<a href="https://huggingface.co/shivansh012"><img src="https://img.shields.io/badge/HUGGINGFACE-shivansh012-0a0606?style=for-the-badge&logo=huggingface&logoColor=EDE6E2&labelColor=D2231B&color=0a0606" alt="HuggingFace" /></a>
+<a href="https://alfred-khaki.vercel.app"><img src="https://img.shields.io/badge/ALFRED-live-0a0606?style=for-the-badge&logo=vercel&logoColor=EDE6E2&labelColor=D2231B&color=0a0606" alt="Alfred" /></a>
 
 <br/>
 
