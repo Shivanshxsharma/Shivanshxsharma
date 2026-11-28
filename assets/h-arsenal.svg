@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-label="ARSENAL">
+  <text x="2" y="44" fill="#FFD400" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="15" font-weight="700" letter-spacing="3">03 //</text>
+  <text x="70" y="45" fill="#8E929A" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="3">ARSENAL<animate attributeName="fill" values="#8E929A;#F2F2F0;#F2F2F0" keyTimes="0;0.15;1" dur="6s" repeatCount="indefinite"/></text>
+  <text x="1196" y="44" text-anchor="end" fill="#5A5E66" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="13" letter-spacing="2">TOOLS ON THE BELT</text>
+  <rect x="0" y="62" width="1200" height="1" fill="#8B949E" fill-opacity="0.28"/>
+  <rect x="0" y="60.5" width="64" height="4" rx="2" fill="#FFD400">
+    <animate attributeName="width" values="64;140;64" dur="5s" repeatCount="indefinite"/></rect>
+</svg>

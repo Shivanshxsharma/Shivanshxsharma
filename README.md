@@ -1,155 +1,73 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Shivansh Sharma - Developer File" width="100%" />
+<img src="./assets/banner.svg" alt="Shivansh Sharma — AI agents, RAG systems, full-stack. NSUT '27" width="100%" />
 
 </div>
 
 <table width="100%">
 <tr>
-<td width="30%" valign="top" align="center">
+<td width="36%" valign="middle" align="center">
 
-<img width="1200" height="1404" alt="1791296983-103 216 143 134" src="https://github.com/user-attachments/assets/b99dcb05-b536-4fed-b91f-4c7a381dc27a" />
+<img width="100%" alt="Shivansh Sharma" src="https://github.com/user-attachments/assets/b99dcb05-b536-4fed-b91f-4c7a381dc27a" />
 
-`Suspect`
+<sub><code>SUBJECT 0427 · IDENTIFIED</code></sub>
 
 </td>
-<td width="70%" valign="top">
+<td width="64%" valign="middle">
 
-```
-════════════════════════════════════════════════════════════════
- DEVELOPER FILE -- STATUS: OPEN TO OPPORTUNITIES
- REGISTERED: NSUT DELHI          CLEARANCE: PORTFOLIO REVIEW
-════════════════════════════════════════════════════════════════
-
- IDENTIFICATION:   NSUT / ICE-2027
- NAME:              SHIVANSH SHARMA
- TITLE:             FULL-STACK DEVELOPER / AI SYSTEMS
- COLLEGE:           NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY
- DEGREE:            B.TECH, INSTRUMENTATION & CONTROL ENGINEERING
- GRADUATION:        2027
- STATUS:            ACTIVELY INTERVIEWING
- ─────────────────────────────────────────────────────────────
- LANGUAGES:  PYTHON . JAVA . JAVASCRIPT
- STACK:      FASTAPI . LANGGRAPH . NEXT.JS . NODE.JS . MONGODB . PINECONE
- ─────────────────────────────────────────────────────────────
- KEY PROJECTS ON FILE:
- A1.  ALFRED      -- AI AGENT PLATFORM
- A2.  DOCINTEL    -- HYBRID RAG PIPELINE
- A3.  HEX         -- REAL-TIME AI CHAT PLATFORM
- A4.  FOCUS POT   -- TASKBAR FOCUS COMPANION
- A5.  PDFPORTAL   -- OFFLINE PDF TOOLS
- A6.  INSIGHTS    -- SOCIAL ANALYTICS DASHBOARD
-════════════════════════════════════════════════════════════════
-```
+<img src="./assets/dossier.svg" alt="Subject profile: Shivansh Sharma, full-stack developer and AI systems engineer. B.Tech Instrumentation and Control, NSUT New Delhi, class of 2027. Published at IEEE iEECON 2026. Status: available." width="100%" />
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/h-cases.svg" alt="01 // Priority cases" width="100%" />
 
-## `> PROJECT FILES`
+<a href="https://alfred-khaki.vercel.app">
+  <img src="./assets/case-alfred.svg" alt="Case 01 — Alfred: a personal AI agent. FastAPI + LangGraph + Next.js, 8+ LLM providers, wiki memory, hybrid RAG on Pinecone. Live at alfred-khaki.vercel.app" width="100%" />
+</a>
 
-<!-- ============ ALFRED ============ -->
-<table width="100%">
-<tr>
-<td width="15%" align="center">
-<img width="938" height="941" alt="Screenshot 2026-07-11 192336" src="https://github.com/user-attachments/assets/e6847592-f76d-4f51-9ee4-8295c933925a" />
+<p align="center"><sub>
+<a href="https://alfred-khaki.vercel.app"><b>Live app</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shivanshxsharma/Alfred">Source</a>
+</sub></p>
 
-</td>
-<td width="85%">
+<a href="https://github.com/Shivanshxsharma/DocIntel">
+  <img src="./assets/case-docintel.svg" alt="Case 02 — DocIntel: accuracy-first RAG for research papers. 90.4% Hit@5 on QASPER, 63% fewer retrieval misses, +30% MRR versus a standard RAG pipeline." width="100%" />
+</a>
 
-### A1 · ALFRED — Personal AI Agent
+<p align="center"><sub>
+<a href="https://github.com/Shivanshxsharma/DocIntel/blob/main/eval/results/RESULTS.md"><b>Benchmark results</b></a> &nbsp;·&nbsp; <a href="https://github.com/Shivanshxsharma/DocIntel">Source</a>
+</sub></p>
 
-**CLASSIFICATION:** Solo-built · Full-Stack · Deployed<br>
-**STACK:** FastAPI · LangGraph · Next.js · Pinecone · Zustand · Render + Vercel
+<img src="./assets/h-archive.svg" alt="02 // Case archive, ranked by usefulness to others" width="100%" />
 
-- `MODEL_REGISTRY` architecture for unified routing across Gemini 2.5 Flash, Llama 3.3 70B, and Cerebras
-- LLM Wiki memory system (inspired by Andrej Karpathy) with session-end summarizer and nightly relevancy decay pruning, cutting memory retrieval latency by 50%
-- 2-layer token-efficient RAG: chat history queried before Pinecone, MarkItDown chunking improving retrieval accuracy by 30%
-- Tavily web search, SSE streaming with abort, JWT auth with refresh tokens, Google OAuth
+<p>
+<a href="https://github.com/Shivanshxsharma/voiceboard"><img src="./assets/case-vboard.svg" alt="Case 03 — Vboard: private Android keyboard with AI voice typing" width="49%" /></a>
+<a href="https://github.com/Shivanshxsharma/pdfportal"><img src="./assets/case-pdfportal.svg" alt="Case 04 — PDFportal: offline PDF tools that open under your cursor" width="49%" /></a>
+</p>
+<p>
+<a href="https://github.com/Shivanshxsharma/focus-pot"><img src="./assets/case-focuspot.svg" alt="Case 05 — Focus Pot: Pomodoro, tasks, music and clipboard on the Windows taskbar" width="49%" /></a>
+<a href="https://github.com/Shivanshxsharma/home-launcher"><img src="./assets/case-homelauncher.svg" alt="Case 06 — Home Launcher: a cinematic home screen for Android TV" width="49%" /></a>
+</p>
+<p>
+<a href="https://github.com/Shivanshxsharma/Hex-AI"><img src="./assets/case-hex.svg" alt="Case 07 — Hex AI: real-time AI chat with seven personalities" width="49%" /></a>
+<a href="https://github.com/Shivanshxsharma/QBR"><img src="./assets/case-qbr.svg" alt="Case 08 — QBR Copilot: a six-agent pipeline that runs a quarterly business review" width="49%" /></a>
+</p>
 
-**LIVE:** [alfred-khaki.vercel.app](https://alfred-khaki.vercel.app)
+<img src="./assets/h-arsenal.svg" alt="03 // Arsenal" width="100%" />
 
-</td>
-</tr>
-</table>
+<img src="./assets/arsenal.svg" alt="Tech stack — AI/LLM: LangGraph, LangChain, Google ADK, Pinecone, Cohere Rerank, Docling, MCP, Whisper. Backend: Python, FastAPI, Node.js, Socket.IO, MongoDB, PostgreSQL. Frontend: Next.js, React, TypeScript, Zustand, TanStack Query, Tailwind. Apps: Tauri 2, Rust, Kotlin. Data/Ops: SQL, Power BI, XGBoost, AWS EC2, Render, Vercel, GitHub Actions." width="100%" />
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/h-signal.svg" alt="04 // Signal" width="100%" />
 
-<!-- ============ DOCINTEL + HEX ============ -->
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### A2 · DOCINTEL — Hybrid RAG Pipeline
+<a href="https://www.linkedin.com/in/shivansh-sharma-a72283283"><img src="https://img.shields.io/badge/LINKEDIN-shivansh--sharma-FFD400?style=for-the-badge&logo=linkedin&logoColor=0a0a0a&labelColor=FFD400&color=0a0a0a" alt="LinkedIn" /></a>
+<a href="https://huggingface.co/shivansh012"><img src="https://img.shields.io/badge/HUGGINGFACE-shivansh012-FFD400?style=for-the-badge&logo=huggingface&logoColor=0a0a0a&labelColor=FFD400&color=0a0a0a" alt="HuggingFace" /></a>
+<a href="https://alfred-khaki.vercel.app"><img src="https://img.shields.io/badge/ALFRED-live-FFD400?style=for-the-badge&logo=vercel&logoColor=0a0a0a&labelColor=FFD400&color=0a0a0a" alt="Alfred" /></a>
 
-**CLASSIFICATION:** Take-home build → HPC deployment<br>
-**STACK:** Docling · Pinecone · BM25 · Cohere Rerank
+<br/>
 
-- Document parsing and chunking via Docling
-- Dense (Pinecone) + sparse (BM25) retrieval merged with RRF, then Cohere Rerank
-- Benchmarked on QASPER against a standard RAG: 63% fewer retrieval misses, +30% MRR
-- Deployed and evaluated on client HPC infrastructure
-
-</td>
-<td width="50%" valign="top">
-
-### A3 · HEX — AI Personality Chat
-
-**CLASSIFICATION:** Full-stack real-time chat, 7 personas<br>
-**STACK:** Node.js · React.js · Socket.IO · Clerk · MongoDB
-
-- Gemini streaming over Socket.IO WebSockets, cutting perceived response latency by 40%
-- JWT auth via Clerk, chat history persisted in MongoDB
-- Backend deployed on Render with concurrency optimization
-
-</td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" alt="" width="100%" />
-
-<!-- ============ FOCUS POT + PDFPORTAL ============ -->
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### A4 · FOCUS POT — Taskbar Focus Companion
-
-**CLASSIFICATION:** Windows app · MIT<br>
-**STACK:** Tauri 2 · Rust · JavaScript
-
-- Lives on the empty left end of the Windows taskbar
-- Pomodoro timer, tasks, and media controls for every player
-- Clipboard history (opt-in, memory only) and a screenshot organizer
-- Windows 11, Material 3, and Liquid Glass themes in an 8 MB app
-
-**REPO:** [focus-pot](https://github.com/Shivanshxsharma/focus-pot) · [Download](https://github.com/Shivanshxsharma/focus-pot/releases/latest/download/FocusPot-Setup.exe)
-
-</td>
-<td width="50%" valign="top">
-
-### A5 · PDFPORTAL — Offline PDF Tools
-
-**CLASSIFICATION:** Windows app · AGPL-3.0<br>
-**STACK:** Tauri 2 · Rust · Python · PyMuPDF
-
-- Drag a file and shake it: a ring of tools opens under the cursor
-- 10 tools: compress, merge, split, rotate, watermark, protect, and more
-- Fully offline, so files never leave the PC
-- Installer built and tested by GitHub Actions on every release
-
-**REPO:** [pdfportal](https://github.com/Shivanshxsharma/pdfportal) · [Download](https://github.com/Shivanshxsharma/pdfportal/releases/latest/download/PDFportal-Setup.exe)
-
-</td>
-</tr>
-</table>
-
-
-
-[![GitHub](https://img.shields.io/badge/GITHUB-Shivanshxsharma-FFD400?style=flat-square&labelColor=0a0a0a)](https://github.com/Shivanshxsharma)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-shivansh--sharma-FFD400?style=flat-square&labelColor=0a0a0a)](https://www.linkedin.com/in/shivansh-sharma-a72283283)
-[![HuggingFace](https://img.shields.io/badge/HUGGINGFACE-shivansh012-FFD400?style=flat-square&labelColor=0a0a0a)](https://huggingface.co/shivansh012)
+<img src="./assets/footer.svg" alt="Need something built? Light the signal." width="100%" />
 
 </div>

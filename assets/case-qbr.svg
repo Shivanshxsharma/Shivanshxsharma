@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="590" height="360" viewBox="0 0 590 360" role="img" aria-labelledby="t">
+  <title id="t">Case 8: QBR COPILOT — Six agents that run a quarterly business review end to end.</title>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.022"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+    <clipPath id="c"><rect width="590" height="360" rx="18"/></clipPath>
+    <clipPath id="ic"><rect x="40" y="78" width="88" height="88" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="590" height="360" fill="#0F1012"/>
+    <rect width="590" height="360" fill="url(#scan)"/>
+    <rect width="590" height="3" fill="#FFD400" fill-opacity="0.85"/>
+    <text x="560" y="150" text-anchor="end" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.5" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="120" font-weight="900">08</text>
+    <text x="40" y="50" fill="#FFD400" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="3">CASE #08</text>
+    <text x="146" y="50" fill="#5A5E66" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12.5" letter-spacing="2.5">// MULTI-AGENT</text>
+    <rect x="40" y="78" width="88" height="88" rx="22" fill="#16171A" stroke="#2C2E33"/><text x="84" y="131" text-anchor="middle" fill="#FFD400" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="22" font-weight="800">QBR</text>
+    <text x="150" y="114" fill="#F2F2F0" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800">QBR COPILOT</text>
+    <text x="150" y="146" fill="#8E929A" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16">Six agents that run a quarterly</text><text x="150" y="168" fill="#8E929A" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16">business review end to end.</text>
+    <rect x="40" y="208" width="7" height="2" fill="#FFD400"/><text x="58" y="214" fill="#C8CBD1" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5">Query, analyse, rank, narrate, validate, chart</text><rect x="40" y="235" width="7" height="2" fill="#FFD400"/><text x="58" y="241" fill="#C8CBD1" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5">Validator agent checks every claim against data</text><rect x="40" y="262" width="7" height="2" fill="#FFD400"/><text x="58" y="268" fill="#C8CBD1" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5">Built for a Kaggle agents hackathon</text>
+    <rect x="40" y="294" width="510" height="1" fill="#25272B"/>
+    <rect x="40" y="310" width="96" height="27" rx="13.5" fill="#16171A" stroke="#2C2E33"/><text x="88.0" y="327.82" text-anchor="middle" fill="#C8CBD1" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12">Google ADK</text><rect x="143" y="310" width="66" height="27" rx="13.5" fill="#16171A" stroke="#2C2E33"/><text x="176.0" y="327.82" text-anchor="middle" fill="#C8CBD1" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="12">Python</text>
+    <text x="550" y="329" text-anchor="end" fill="#FFD400" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">VIEW CODE ↗</text>
+  </g>
+</svg>
